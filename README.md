@@ -1,5 +1,8 @@
 # BardToBard
 
+**EN:** Desktop tool to edit and adapt MIDI files for playing as a Bard in Final Fantasy XIV, via Bard Music Player / Midibard2 — fixes chords, pitch bend, drums and voices the in-game instrument can't handle, with a built-in audio preview.
+**PT:** Ferramenta desktop para editar e adaptar arquivos MIDI antes de tocá-los como Bard em Final Fantasy XIV, via Bard Music Player / Midibard2 — corrige acordes, pitch bend, bateria e vozes que o instrumento in-game não reproduz, com preview de áudio integrado.
+
 Ferramenta desktop para editar e adaptar arquivos MIDI antes de tocá-los como Bard em **Final Fantasy XIV**, via **Bard Music Player / Midibard2**.
 
 Um MIDI qualquer (exportado de um DAW, baixado por aí, tirado de outro jogo etc.) quase sempre tem coisas que o instrumento in-game não consegue reproduzir bem: acordes com mais notas do que o Bard toca ao mesmo tempo, pitch bend que o jogo ignora, baterias com várias peças numa track só, vozes empilhadas numa mesma linha. O BardToBard automatiza os ajustes desses problemas e ainda deixa ouvir o resultado antes de levar pro jogo, simulando como o Midibard2 vai reproduzir o arquivo — sem precisar abrir o FFXIV pra testar.
