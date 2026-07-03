@@ -6,6 +6,12 @@ Um MIDI qualquer (exportado de um DAW, baixado por aí, tirado de outro jogo etc
 
 Construído em Python com [Flet](https://flet.dev) para a interface gráfica.
 
+## Download
+
+Baixe a última versão pronta pra usar (executável + soundfont) na página de releases:
+
+**[BardToBard v1.0.0](https://github.com/Wreef/BardToBard/releases/tag/v1.0.0)**
+
 ## Funcionalidades
 
 - **Ajustar Acordes** — reduz notas simultâneas em excesso numa track, mantendo só o máximo que o Bard consegue tocar ao mesmo tempo.
@@ -25,7 +31,7 @@ Construído em Python com [Flet](https://flet.dev) para a interface gráfica.
 ## Instalação
 
 ```bash
-git clone https://github.com/<seu-usuario>/BardToBard.git
+git clone https://github.com/Wreef/BardToBard.git
 cd BardToBard
 python -m venv .venv
 .venv\Scripts\activate      # Windows
@@ -64,8 +70,4 @@ icone.ico        # ícone do executável
 
 ## Nota sobre o soundfont
 
-Se você quiser rodar a partir do código-fonte, baixe o `.sf2` na página de Releases e coloque na raiz do projeto (ou aponte o app pra ele).
-
-## Licença
-
-Defina aqui a licença do projeto (ex.: MIT) antes de publicar, caso queira deixá-lo aberto para outros usarem/contribuírem.
+Se você quiser rodar a partir do código-fonte, baixe o `.sf2` na página de [Releases] e coloque na raiz do projeto (ou aponte o app pra ele).
