@@ -64,7 +64,7 @@ icone.ico        # ícone do executável
 
 ## Nota sobre o soundfont
 
-O arquivo de soundfont (`.sf2`) usado para o preview de áudio **não está incluído neste repositório** (veja `.gitignore`). Se ele foi extraído dos arquivos do jogo Final Fantasy XIV, ele é propriedade da Square Enix e não deve ser redistribuído publicamente — forneça o seu próprio soundfont localmente ou aponte o app para um já existente na sua máquina.
+Se você quiser rodar a partir do código-fonte, baixe o `.sf2` na página de Releases e coloque na raiz do projeto (ou aponte o app pra ele).
 
 ## Licença
 
