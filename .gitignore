@@ -1,0 +1,26 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Build / distribuição (PyInstaller)
+build/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos de IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Arquivos grandes / binários gerados
+*.exe
+*.dll
+
+# Soundfont (arquivo grande; ver nota no README sobre distribuição)
+*.sf2
